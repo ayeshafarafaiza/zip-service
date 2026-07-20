@@ -1,0 +1,17 @@
+test/
+src/
+all-file/
+all-file-output/
+coverage/
+
+example.ts
+tsconfig.json
+.eslint*
+.prettier*
+jest.config.js
+.vscode/
+
+*.log
+npm-debug.log*
+
+.DS_Store
